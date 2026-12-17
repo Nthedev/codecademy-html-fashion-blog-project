@@ -1,24 +1,14 @@
-# Codecademy HTML Fashion Blog Project
+# Fashion blog page
 
-This repository is for practicing core HTML skills through building a simple blog post page. The project concept originates from Codecademy's Learn HTML course. Images have been downloaded from Codecademy materials for educational purposes.
+A single-page blog article built from Codecademy's Learn HTML exercise — "Everyday with Isa", an insider's guide to New York Fashion Week.
 
-## Overview
+[Live demo](https://codecademy-html-fashion-blog-project.vercel.app/)
 
-A fashion blog page titled "Everyday with Isa" featuring an NYC Fashion Week (NYFW) insider's guide. This project demonstrates fundamental HTML concepts including semantic markup, hyperlinks, image embedding, and page organization.
+## What it practices
 
-## Technologies Used
+- Headings, paragraphs, lists
+- Internal anchor links and an external link
+- Images with relative paths
+- `div` sections and `strong` emphasis
 
-- HTML5
-- Relative image paths (webp, jpeg formats)
-
-## Skills Demonstrated
-
-- Semantic HTML structure (`h1`–`h4`, `<div>`, etc.)
-- Hyperlinks (internal anchors + external links)
-- Image embedding with relative paths
-- Page layout organization
-- Basic content structuring (lists, paragraphs, highlighting)
-
-## Live Demo
-
-Visit the deployed site: [https://codecademy-html-fashion-blog-project.vercel.app/](https://codecademy-html-fashion-blog-project.vercel.app/)
+Content and images are from the Codecademy exercise.
